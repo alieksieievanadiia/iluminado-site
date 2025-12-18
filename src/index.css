@@ -1,0 +1,21 @@
+/* iluminado-site/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base body styling for the project */
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #333333;
+  background-color: #F8F4ED;
+}
+
+/* Optional: Custom scrollbar for better aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4b898;
+  border-radius: 4px;
+}
